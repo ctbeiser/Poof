@@ -1,0 +1,107 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100/
+.fseventsd/
+.Spotlight-V100/
+.TemporaryItems/
+.Trashes/
+
+# Xcode user data
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+*.xcsettings
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+**/xcshareddata/IDEWorkspaceChecks.plist
+
+# Xcode build products and archives
+build/
+DerivedData/
+*.hmap
+*.app/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.xcarchive/
+*.xcresult/
+*.xctestrun
+*.xccovarchive
+*.xccovreport
+*.bcsymbolmap
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
+
+# Swift Package Manager
+.build/
+Packages/
+.swiftpm/xcode/
+.swiftpm/configuration/registries.json
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Bazel
+bazel-*
+
+# Bundler and Mint
+.bundle/
+vendor/bundle/
+.mint/
+
+# fastlane generated output
+fastlane/Preview.html
+fastlane/report.xml
+fastlane/screenshots/
+fastlane/test_output/
+fastlane/builds/
+
+# Code coverage and profiling
+*.gcda
+*.gcno
+*.profdata
+*.profraw
+
+# Tool caches and hot-reload projects
+.swiftlint.cache
+.swiftformat.cache
+iOSInjectionProject/
+
+# Signing credentials and provisioning profiles
+*.cer
+*.csr
+*.key
+*.mobileprovision
+*.p8
+*.p12
+*.pem
+*.provisionprofile
+.netrc
+
+# Local environment files (commit example files instead)
+.env
+.env.*
+!.env.example
+!.env.sample
+.xcode.env.local
+
+# Conductor workspace metadata
+.context/
